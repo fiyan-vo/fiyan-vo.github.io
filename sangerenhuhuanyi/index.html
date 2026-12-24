@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三人互换麦子_麦田协作种植_小麦农事经验交流</title>
+<meta name="description" content="三人互换麦子是一个聚焦麦田协作种植与农事交流的乡村品牌，分享小麦选种、轮作、托管与田间管理经验，连接种麦人与农技服务。">
+<meta name="keywords" content="三人互换麦子,麦田协作,小麦种植,麦种互换,农事交流,小麦托管">
+<meta name="theme-color" content="#2f5d3a">
+<link rel="canonical" href="https://www.sanrenhuhuanmaizi.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "三人互换麦子",
+  "url": "https://www.sanrenhuhuanmaizi.cn/",
+  "description": "聚焦三人互换麦子式协作种植、小麦选种与田间管理的乡村农事交流品牌。",
+  "foundingDate": "2019-05-01",
+  "areaServed": ["河南", "山东", "河北", "安徽", "江苏"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-118-2026",
+    "contactType": "农事咨询",
+    "availableLanguage": "zh-CN"
+  },
+  "sameAs": ["https://www.sanrenhuhuanmaizi.cn/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d3a;
+  --brand-dark:#1f3f28;
+  --brand-soft:#e8f1e6;
+  --accent:#c98a2e;
+  --accent-soft:#fbf1df;
+  --ink:#1d2b21;
+  --ink-2:#47584c;
+  --line:#d7e0d5;
+  --bg:#f7faf5;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(31,63,40,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#dcebdd;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center;}
+.topbar strong{color:#f6e2b8;font-weight:600;}
+
+/* 头部 + 导航 */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,250,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;
+}
+.logo .mark{
+  width:2.3rem;height:2.3rem;flex:0 0 auto;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#f4c765,#c98a2e 70%);
+  display:grid;place-items:center;color:#3d2a09;font-size:.78rem;font-weight:800;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid #9cc4a4;outline-offset:2px;}
+nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#20402a 0%,#2f5d3a 45%,#4b7b45 100%);
+  color:#f3f8f1;
+  padding:5.2rem 0 4.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(closest-side at 80% 20%,rgba(244,199,101,.28),transparent 70%),
+    repeating-linear-gradient(100deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4vw,3rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#f6d68f;}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dcebdd;max-width:46ch;}
+.hero .tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0 1.6rem;}
+.hero .tags a{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;color:#f0f7ee;
+  transition:background .2s,transform .2s;
+}
+.hero .tags a:hover{background:rgba(246,214,143,.28);transform:translateY(-2px);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#33230a;box-shadow:0 8px 18px rgba(201,138,46,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 22px rgba(201,138,46,.45);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.btn:focus-visible{outline:3px solid #f6d68f;outline-offset:3px;}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.83rem;color:#cfe3cc;padding-top:.7rem;}
+
+/* 数据条 */
+.stats{background:var(--card);border-bottom:1px solid var(--line);}
+.stats ul{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stats li{text-align:center;padding:.4rem;}
+.stats b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand);}
+.stats span{font-size:.86rem;color:var(--ink-2);}
+
+/* 通用 section */
+section{padding:3.6rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;margin-bottom:.35rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);}
+.sec-head p{color:var(--ink-2);}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-grid figure{margin:0;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.about-list{display:grid;gap:.9rem;margin-top:1.2rem;}
+.about-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:.8rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.about-list li strong{color:var(--brand-dark);}
+
+/* 体验卡片 */
+.alt{background:linear-gradient(180deg,#f0f6ee,#f7faf5);}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b6cdb6;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin:0;}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-2);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--accent-soft);
+  border:1px solid #efd9b0;color:#8a5c12;border-radius:999px;padding:.28rem .8rem;
+  font-size:.83rem;cursor:pointer;transition:background .2s,transform .15s;
+}
+.like-btn:hover{transform:translateY(-1px);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.like-btn:focus-visible{outline:3px solid #e2b463;outline-offset:2px;}
+
+/* 筛选 + 搜索 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:#a9c4ab;}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.chip:focus-visible{outline:3px solid #9cc4a4;outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.48rem .85rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);min-width:12rem;font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:.48rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.filter-empty{
+  display:none;background:var(--accent-soft);border:1px dashed #e0c58f;color:#7a5511;
+  padding:.9rem 1.1rem;border-radius:10px;font-size:.92rem;
+}
+.filter-empty.show{display:block;}
+
+/* 资讯列表 */
+.news-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem;}
+.news-main{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.news-main img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem;}
+.news-main h3{font-size:1.2rem;color:var(--brand-dark);}
+.news-main .tags-row{display:flex;flex-wrap:wrap;gap:.45rem;margin:.7rem 0 0;}
+.tag{background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;padding:.2rem .65rem;border-radius:6px;}
+.news-list{display:flex;flex-direction:column;gap:.9rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#b6cdb6;box-shadow:0 8px 18px rgba(31,63,40,.08);}
+.news-item h3{font-size:1rem;margin:0 0 .25rem;color:var(--brand-dark);}
+.news-item time{font-size:.8rem;color:#7a8b7d;display:block;margin-bottom:.3rem;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 现场图集 */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;}
+.gallery figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:var(--brand-dark);}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform .35s;}
+.gallery figure:hover img{transform:scale(1.07);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .7rem;font-size:.8rem;
+  color:#f2f8f0;background:linear-gradient(transparent,rgba(20,42,27,.86));
+}
+
+/* 体验/行程 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;background:var(--brand);color:#fff;
+  font-size:.82rem;font-weight:800;padding:.18rem .6rem;border-radius:8px;
+}
+.step h3{font-size:1.02rem;color:var(--brand-dark);margin:.5rem 0 .45rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 常见问题 */
+.faq-list{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid #9cc4a4;outline-offset:-3px;}
+.faq-q .sign{flex:0 0 auto;font-size:1.1rem;color:var(--accent);transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* 订阅表单 */
+.cta-band{background:linear-gradient(120deg,#23482e,#3a6a41);color:#eef6ec;}
+.cta-band .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.5vw,1.9rem);}
+.cta-band p{color:#cfe3cc;}
+.form-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.form-row input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:10px;padding:.7rem .9rem;font-family:inherit;font-size:.92rem;
+}
+.form-row input::placeholder{color:#c7dcc5;}
+.form-row input:focus{outline:2px solid #f6d68f;outline-offset:1px;}
+.form-note{font-size:.82rem;color:#bcd3ba;margin-top:.6rem;}
+
+/* 页脚 */
+footer.site{background:#16281c;color:#b9cdb8;font-size:.9rem;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#f1f8ef;font-size:.98rem;margin:0 0 .7rem;}
+footer.site a:hover{color:#f6d68f;text-decoration:underline;}
+footer.site li{margin-bottom:.42rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.82rem;color:#93ab94;
+}
+
+/* Toast + 回顶 */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1f3f28;color:#f2f8f0;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 12px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(31,63,40,.3);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band .wrap{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  html{font-size:95%;}
+  .nav-toggle{display:block;}
+  nav{
+    display:none;width:100%;border-top:1px solid var(--line);margin-top:.6rem;padding:.5rem 0;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;}
+  nav a{padding:.65rem .8rem;}
+  .navbar{flex-wrap:wrap;}
+  .stats ul{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .hero{padding:3.2rem 0 2.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>农事咨询热线 <strong>400-118-2026</strong>　周一至周六 08:30–18:00</span>
+    <span>本站内容更新于 <time datetime="2026-12-03">2026年12月3日</time></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="三人互换麦子 首页">
+      <span class="mark" aria-hidden="true">麦</span>
+      <span>三人互换麦子</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#trips">协作体验</a></li>
+        <li><a href="#news">田野资讯</a></li>
+        <li><a href="#gallery">麦田现场</a></li>
+        <li><a href="#steps">如何参与</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>三个人，<em>互换一捧麦子</em><br>把田里的经验换到彼此的手上</h1>
+        <p class="lead">三人互换麦子取自老麦区流传的农事规矩：三户人家各出一份麦种，换着种、换着看、换着收。我们把这份规矩搬到今天的麦田里——用真实的田块、真实的亩产数据和可核查的种子编号，让种麦人互相验证品种、互相兜底风险。</p>
+        <div class="tags">
+          <a href="#trips">麦种互换</a>
+          <a href="#news">田管实录</a>
+          <a href="#steps">轮作托管</a>
+          <a href="#about">亩产比对</a>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#trips">查看协作体验</a>
+          <a class="btn btn-ghost" href="#contact">提交互换意向</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=70" alt="三人互换麦子协作田块，三人站在麦穗低垂的麦田里查看麦粒饱满度" width="1000" height="750" loading="eager">
+        <figcaption>三人互换麦子示范田：早播区与晚播区各占一半，用同一份种子比出真实差异。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <ul>
+        <li><b>126</b><span>登记互换田块（块）</span></li>
+        <li><b>3,400</b><span>参与互换的农户（户）</span></li>
+        <li><b>11</b><span>主产省区覆盖（个）</span></li>
+        <li><b>94.6%</b><span>换后首季达标率</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Story</span>
+        <h2>三人互换麦子要解决的，从来不是种子够不够</h2>
+        <p>我们走访了豫东、鲁西南与皖北的十四个产粮村，反复听到同一句话：好种子家家都有，难的是不知道哪一份更适合自家的地。三人互换麦子把"换种"变成一件可查、可比、可复盘的事。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=70" alt="三人互换麦子工作台，玻璃皿中并排摆放三份不同品种小麦籽粒用于对比" width="900" height="720" loading="lazy">
+          <figcaption>每份参与互换的麦种都会留样两公斤，贴编号、记来源、存三年。</figcaption>
+        </figure>
+        <div>
+          <h3>从三户人家，到一张互相托底的网</h3>
+          <p>最初的三人互换麦子只是三户相邻茅屋的小约定：张家出一号麦，李家出二号麦，王家出三号麦，秋后把自家亩产、倒伏情况、病害记录抄在信封上换回来。没有仪器，没有实验室，只有一块黑板和三个数字。</p>
+          <p>这样的"土办法"管用，是因为它把选择和结果直接摆在台面上。后来，我们把黑板换成了登记表，把信封换成了电子档案，把三家换成了跨县的互助小组，但规矩没变：谁换走一份种子，谁就要把这一季真实发生的事写清楚交回来。三人互换麦子的价值，正藏在这份互相负责的关系里。</p>
+          <ul class="about-list">
+            <li><strong>编号留样：</strong>所有参与互换的小麦籽粒统一编号、留样、封存，三年内可追溯来源田块与轮作记录。</li>
+            <li><strong>三户成组：</strong>三人互换麦子按三户一组配对，避免单一来源偏差，也让经验在组内持续交换。</li>
+            <li><strong>亩产互验：</strong>秋收时由组内第二户到场过秤，数字双方签字，杜绝"心里有数、纸上没有"的情况。</li>
+            <li><strong>失败也留档：</strong>倒伏、纹枯、冻害、晚播减产一律如实记入档案，三人互换麦子把坏结果看得和好结果一样重要。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trips" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Field Experience</span>
+        <h2>三份可以亲手参与的麦田协作体验</h2>
+        <p>所有体验项目都以三人互换麦子的三户成组规则运行，限定田块、限定人数。你可以带着自家的一公斤麦种来，也可以空手来，先看一季再决定。</p>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="换种" data-keywords="麦种互换 编号留样 早播 晚播">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="麦种互换准备现场，三只布袋分别装三份小麦种子并贴有编号标签" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>麦种互换 · 一公斤起换</h3>
+            <p>带一公斤自家留种入场，与另外两户交换籽粒。成组前先做过筛与芽率初检，互换后由三人互换麦子统一贴编号封样，方便回访时比对。</p>
+            <div class="meta">
+              <span class="tag">换种</span>
+              <button class="like-btn" type="button" data-likes="37" aria-pressed="false">♡ <span class="num">37</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="田管" data-keywords="冬前镇压 冻害 返青水 麦田管理">
+          <img src="https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=800&q=70" alt="冬季麦田管理现场，农户低头检查麦苗分蘖与土壤墒情" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>冬前田管 · 三方巡田</h3>
+            <p>三人互换麦子的小组会在冬前一起巡田，逐块记录分蘖数、群体密度与土壤墒情，把"要不要浇封冻水"这类判断放到同一张表格上讨论。</p>
+            <div class="meta">
+              <span class="tag">田管</span>
+              <button class="like-btn" type="button" data-likes="52" aria-pressed="false">♡ <span class="num">52</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="托管" data-keywords="土地托管 轮作 代耕 秋收过秤">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=70" alt="拖拉机在连片麦田中作业，远处是托管地块的界桩与记录牌" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>轮作托管 · 过秤互验</h3>
+            <p>外出务工的家庭可以把地块交给同组两户代管，收成过秤时由第三方到场。三人互换麦子要求所有托管记录留痕，宁可麻烦，不留糊涂账。</p>
+            <div class="meta">
+              <span class="tag">托管</span>
+              <button class="like-btn" type="button" data-likes="28" aria-pressed="false">♡ <span class="num">28</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="换种" data-keywords="抗倒伏 强筋 弱筋 品种对比">
+          <img src="https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=800&q=70" alt="成熟小麦穗特写，麦粒饱满呈金黄色，展示抗倒伏品种的穗部形态" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>品种比对 · 强筋与普通</h3>
+            <p>同一块地划成三份，分别种强筋、中筋与本地老品种，用三人互换麦子的统一表格记录穗粒数、千粒重和倒伏等级，秋后公开比对。</p>
+            <div class="meta">
+              <span class="tag">换种</span>
+              <button class="like-btn" type="button" data-likes="64" aria-pressed="false">♡ <span class="num">64</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="田管" data-keywords="返青追肥 拔节 赤霉病 防病">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="春季麦田返青，绿色麦苗成行，田间有人提着水桶观察苗情" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>春季防病 · 三次入场</h3>
+            <p>返青、拔节、抽穗开花的三个关键节点，三人互换麦子小组各安排一次集中入场，记录用药窗口、天气条件与病情指数，形成本组的防病日历。</p>
+            <div class="meta">
+              <span class="tag">田管</span>
+              <button class="like-btn" type="button" data-likes="41" aria-pressed="false">♡ <span class="num">41</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="托管" data-keywords="收割机 损耗 麦茬 仓储 干燥">
+          <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=800&q=70" alt="联合收割机在金色麦田中收获，麦茬整齐，旁边有记录收割损耗的农户" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>收割损耗 · 一起记账</h3>
+            <p>联合收割的落粒损耗常被忽略。三人互换麦子要求在田头铺布取样，三户各领一块抓样区，把损耗率写进当季总结，明年作业时再改。</p>
+            <div class="meta">
+              <span class="tag">托管</span>
+              <button class="like-btn" type="button" data-likes="33" aria-pressed="false">♡ <span class="num">33</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Field Notes</span>
+        <h2>来自麦垄之间的田野资讯</h2>
+        <p>以下内容由三人互换麦子各地互助小组整理，按标签归档。你可以用下方筛选与搜索快速找到感兴趣的一季。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="全部" type="button">全部</button>
+        <button class="chip" data-filter="换种" type="button">换种</button>
+        <button class="chip" data-filter="田管" type="button">田管</button>
+        <button class="chip" data-filter="托管" type="button">托管</button>
+        <button class="chip" data-filter="收获" type="button">收获</button>
+        <div class="search-box">
+          <label for="kwSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索麦田资讯</label>
+          <input id="kwSearch" type="search" placeholder="搜索：倒伏 / 轮作 / 过秤…" aria-label="搜索麦田资讯">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-empty" id="emptyTip">没有找到匹配的资讯。换个关键词，或点"全部"重新查看三人互换麦子的全部田野记录。</p>
+
+      <div class="news-grid">
+        <article class="news-main" data-cat="换种" data-keywords="三人互换麦子 麦种互换 芽率 编号留样 豫东">
+          <img src="https://images.unsplash.com/photo-1501430654243-c934cec2e1c0?auto=format&fit=crop&w=1000&q=70" alt="豫东麦种互换现场，三筐小麦籽粒并排放置，旁边是写着编号的登记表" width="1000" height="625" loading="lazy">
+          <h3>三人互换麦子：豫东七组完成冬前换种，芽率初检全部过线</h3>
+          <p>11月下旬，豫东地区七个三人互换麦子互助小组完成了本年度的麦种互换。本次共交换籽粒四十二份，每份一公斤起，统一留样后送芽率初检，结果均在九成以上。组长们提到，今年天气偏干，互换前额外增加了一道筛除秕粒的工序，把杂质和瘪粒在入袋前挑出去，互换的"好用度"比往年更高。</p>
+          <p>与往年不同的是，今年的三人互换麦子增加了"同组异播"要求：同一份籽粒在一户早播、一户晚播，秋后把两块地的分蘖与穗粒数摆在一起看。多位组长认为，这个做法让原本只停留在口头上的播期经验，第一次有了可以对照的数字。</p>
+          <div class="tags-row">
+            <span class="tag">换种</span><span class="tag">编号留样</span><span class="tag">芽率</span><span class="tag">豫东</span>
+          </div>
+        </article>
+
+        <div class="news-list" id="newsList">
+          <article class="news-item" data-cat="田管" data-keywords="冬前镇压 分蘖 冻害 鲁西南">
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>鲁西南冬前巡田：压与不压，两垄麦苗差在哪</h3>
+            <p>三户同组巡田后发现，经过一次冬前镇压的地块，越冬期间的死苗与冻害明显更少，三人互换麦子小组据此统一了明年的镇压窗口。</p>
+          </article>
+          <article class="news-item" data-cat="换种" data-keywords="强筋小麦 千粒重 品种对比 皖北">
+            <time datetime="2026-11-19">2026年11月19日</time>
+            <h3>皖北强筋品种比对：千粒重上去了，容重也稳住了</h3>
+            <p>同一块地划三份，强筋品种在千粒重上占优，老品种则在抗逆性上更稳。三人互换麦子把两个结果并列归档，留给下季播种做参考。</p>
+          </article>
+          <article class="news-item" data-cat="托管" data-keywords="土地托管 代耕 过秤 记录留痕">
+            <time datetime="2026-11-11">2026年11月11日</time>
+            <h3>外出务工家庭的托管田，过秤当天来了两个人</h3>
+            <p>按三人互换麦子的规则，托管田秋收过秤时由组内第二户到场，双方签字。这户人家在外地，收到照片与数字后回复了一句"踏实"。</p>
+          </article>
+          <article class="news-item" data-cat="田管" data-keywords="赤霉病 抽穗 开花 用药窗口 天气">
+            <time datetime="2026-11-04">2026年11月4日</time>
+            <h3>赤霉病防控：抓住抽穗到开花这四五天</h3>
+            <p>小组梳理了近三年的天气与病情记录，认为防病效果的关键是抢在抽穗开花期遇雨的窗口前完成一次用药，三人互换麦子已把这一条写进本组防病日历。</p>
+          </article>
+          <article class="news-item" data-cat="收获" data-keywords="收割损耗 落粒 田头取样 麦茬">
+            <time datetime="2026-10-27">2026年10月27日</time>
+            <h3>田头铺一块布，把收割损耗算明白</h3>
+            <p>三户各领一块抓样区，收割后清点落粒。损耗率一算出来，机手便主动降低了作业速度。这项土办法，如今成了三人互换麦子的常规动作。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Gallery</span>
+        <h2>麦田现场：三户人、一块地、一季账</h2>
+        <p>所有照片均来自三人互换麦子参与田块，记录了从换种、巡田到过秤的几个常见瞬间。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=600&q=70" alt="三人互换麦子田块航拍，麦田被分成三块相邻地块并立有编号牌" width="600" height="600" loading="lazy">
+          <figcaption>三块相邻地块，同组异播</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=600&q=70" alt="农户手中捧起一捧金黄小麦籽粒，展示三人互换麦子的留样麦种" width="600" height="600" loading="lazy">
+          <figcaption>留样麦种，逐份编号</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=70" alt="麦田边的记录本与铅笔，纸页上写满亩产和分蘖数字" width="600" height="600" loading="lazy">
+          <figcaption>手写记录，秋后对账</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1626968365653-9f4b7f1d1f0e?auto=format&fit=crop&w=600&q=70" alt="收割后的麦田秸秆打捆，远处停着一辆农用运输车" width="600" height="600" loading="lazy">
+          <figcaption>过秤之后，秸秆还田</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2>参与三人互换麦子的三步</h2>
+        <p>不设门槛、不收费，唯一的要求是把这一季的真实结果交回来。三人互换麦子相信，交换的从来不只是种子。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>登记与配对</h3>
+          <p>填写地块位置、面积、常用品种与近三年亩产区间。三人互换麦子按距离和地力把三户配成一组，避免"跨得太远兑不上茬"。</p>
+        </article>
+        <article class="step">
+          <h3>换种与留样</h3>
+          <p>每组各带一份籽粒到场，现场过筛、装袋、贴编号，留样两公斤封存。互换后的播种、施肥、播期按各自习惯进行，不作统一干预。</p>
+        </article>
+        <article class="step">
+          <h3>巡田与对账</h3>
+          <p>冬前、返青、抽穗三个节点各巡田一次，秋收时由组内第二户到场过秤签字。所有数字进入三人互换麦子档案，成为下一季的判断依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于三人互换麦子的常见问题</h2>
+        <p>点击任意问题展开查看。若仍有疑问，可致电上方热线或通过页面底部的意向表单留下联系方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>三人互换麦子的"互换"到底换的是什么？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>换的是三样东西：籽粒本身、地块表现、以及一整季的真实记录。籽粒带走，记录要还回来。正因为后者才让三人互换麦子区别于普通的换种，它交换的是可被验证的经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>参与需要交钱吗？留样会退回吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>参与三人互换麦子不收取任何费用。留样两公斤封存三年，用于追溯与比对，不退回；如参与者需要，可在秋季对账后申请领取等量籽粒作为补偿。种子的来源信息对组内公开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如果换来的品种减产了怎么办？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>三人互换麦子不承诺产量，也不做赔偿。我们做的是把减产的环节记录下来：是播期偏晚、是墒情不足、还是品种不适应地力。如实写进档案，比补偿更有用，也让下一季的选择有据可依。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>三户必须住得很近吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议在同一乡镇或相邻乡镇，便于巡田和过秤时人到场。三人互换麦子也支持跨县组队，但需要自定巡田与过秤的到场安排，且组内至少有一户能承担现场记录的工作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>非种麦人也能参与吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。三人互换麦子接受农技人员、返乡青年与研究者以"观察户"身份加入，不参与换种但需承担记录与巡田任务。观察户不占三户名额，需由所在小组同意。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>把自家的一公斤麦种带来，加入三人互换麦子</h2>
+        <p>留下联系方式与地块大致位置，我们会把最近的一组、下一次换种时间与需要准备的材料一并发给你。登记后不强制参与，先看一季也欢迎。</p>
+      </div>
+      <div>
+        <form id="joinForm" novalidate>
+          <div class="form-row">
+            <label for="phone" style="position:absolute;left:-9999px;">联系电话</label>
+            <input id="phone" name="phone" type="tel" placeholder="联系电话或微信" required>
+            <label for="place" style="position:absolute;left:-9999px;">地块所在地区</label>
+            <input id="place" name="place" type="text" placeholder="地块所在县区，如：皖北 濉溪" required>
+            <button class="btn btn-primary" type="submit">提交互换意向</button>
+          </div>
+          <p class="form-note" id="formNote">提交即表示同意用于联系与分组安排，三人互换麦子不会向第三方提供你的联系方式。</p>
+        </form>
+        <div style="margin-top:1rem;">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>三人互换麦子</h4>
+        <p>一个以三户成组、编号留样、亩产互验为规则的麦田协作品牌。我们与主产区的种麦人一起，把口头经验变成可对照的记录，让每一次换种都留下可以复查的痕迹。</p>
+      </div>
+      <div>
+        <h4>协作内容</h4>
+        <ul>
+          <li><a href="#trips">麦种互换</a></li>
+          <li><a href="#trips">冬前田管</a></li>
+          <li><a href="#trips">轮作托管</a></li>
+          <li><a href="#steps">三户配对</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#news">田野资讯</a></li>
+          <li><a href="#gallery">麦田现场</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与登记</h4>
+        <ul>
+          <li>农事咨询：400-118-2026</li>
+          <li>邮件：hello@sanrenhuhuanmaizi.cn</li>
+          <li>登记处：豫东·鲁西南·皖北各联络点</li>
+          <li><a href="#contact">提交互换意向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 三人互换麦子 保留所有权利</span>
+      <span>三人互换麦子 · 小麦协作种植与农事交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  function syncNav(){
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.likes, 10);
+      var num = btn.querySelector('.num');
+      num.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这条麦田记录点赞' : '已取消点赞');
+    });
+  });
+
+  // 资讯筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.news-main, .news-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('kwSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var cat = el.dataset.cat || '';
+      var text = (el.textContent + ' ' + (el.dataset.keywords || '')).toLowerCase();
+      var okCat = (activeFilter === '全部') || (cat === activeFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); showToast('已按关键词筛选田野资讯'); });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 20) + 'px' : '0';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制，可发给同组的两户人家'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 表单提交反馈
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phone').value.trim();
+    var place = document.getElementById('place').value.trim();
+    var note = document.getElementById('formNote');
+    if(!phone || !place){
+      note.textContent = '请填写联系电话与地块所在县区，方便三人互换麦子为你就近配对。';
+      note.style.color = '#f6d68f';
+      return;
+    }
+    note.textContent = '已收到你的互换意向，我们会在三个工作日内联系并告知最近的小组与换种时间。';
+    note.style.color = '#d9efd6';
+    joinForm.reset();
+    showToast('互换意向已提交');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
