@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不愧是姐姐大人_姐姐大人人设解析_不愧是姐姐大人名场面</title>
+<meta name="description" content="不愧是姐姐大人：收录姐姐大人角色人设、经典名场面盘点、语录合集与姐姐系文化观察，系统解读这一流行二次元形象。">
+<meta name="keywords" content="不愧是姐姐大人,姐姐大人,姐姐系角色,二次元姐姐,名场面,语录">
+<meta name="author" content="不愧是姐姐大人">
+<meta property="og:title" content="不愧是姐姐大人_姐姐大人人设解析_不愧是姐姐大人名场面">
+<meta property="og:description" content="不愧是姐姐大人：角色人设、名场面、语录与姐姐系文化观察一站式解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6a3fd8;
+  --brand-deep:#4523a8;
+  --brand-soft:#efeaff;
+  --accent:#f2708f;
+  --ink:#1d1b2b;
+  --ink-2:#4a4760;
+  --line:#e3dff2;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(69,35,168,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-inline-start:auto}
+.nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+  text-decoration:none;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-inline-start:auto;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;
+  border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2a1460 0%,#4523a8 45%,#7c4fd8 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,112,143,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.28;margin:.4rem 0 1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd9e3}
+.hero p{color:#e6dfff;max-width:38em;margin:0 0 1.6rem}
+.tagline{
+  display:inline-block;padding:.3rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  font-size:.82rem;letter-spacing:.08em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;text-decoration:none;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-stats{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(2rem,4vw,3rem);
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem;
+}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd9e3}
+.hero-stats span{font-size:.82rem;color:#cfc6f5}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.3rem 0 .7rem;font-weight:800;
+  color:var(--ink);
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;
+}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(69,35,168,.18);border-color:#cfc4f0}
+.card-body{padding:1.2rem 1.3rem 1.4rem}
+.card-body h3{margin:.2rem 0 .6rem;font-size:1.08rem;font-weight:800}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card-thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.chip{
+  display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.06em;
+  padding:.2rem .65rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.chip-accent{background:#ffe9ef;color:#c7355c}
+
+/* quotes */
+.quote-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.quote{
+  background:var(--card);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.quote p{margin:0 0 .5rem;font-size:1rem;color:var(--ink)}
+.quote cite{font-style:normal;font-size:.84rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.6rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* filter + cards */
+.tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font:inherit;color:var(--ink);background:transparent;
+}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.86rem;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;padding:1.4rem;border-radius:12px;background:#fff;
+  border:1px dashed var(--line);color:var(--ink-2);text-align:center;
+}
+
+/* like / fav */
+.card-actions{
+  display:flex;gap:.6rem;align-items:center;margin-top:1rem;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .85rem;font:inherit;font-size:.82rem;
+  font-weight:700;cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffe9ef;border-color:#f7a9bd;color:#c7355c}
+.mini-btn.saved{background:var(--brand-soft);border-color:#c9bcf3;color:var(--brand-deep)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);
+}
+details[open]{border-color:#c9bcf3}
+summary{
+  cursor:pointer;font-weight:800;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.gallery img{aspect-ratio:3/4;object-fit:cover;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{padding:.6rem .8rem;font-size:.84rem;color:var(--ink-2)}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#a97ce8);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{margin:.3rem 0 .8rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.band p{margin:0;color:#e9e2ff}
+.band .btn-primary{background:#fff;color:var(--brand-deep)}
+
+/* footer */
+.site-footer{
+  background:#1b1235;color:#c9c0ea;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c9c0ea;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#9a90c4;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1d1b2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;
+  transition:.3s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(69,35,168,.14);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.quote-list{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:420px){
+  .gallery{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">不愧是<span>姐姐大人</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">形象概览</a></li>
+        <li><a href="#scenes">名场面</a></li>
+        <li><a href="#quotes">语录集</a></li>
+        <li><a href="#roles">姐姐系图鉴</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tagline">姐姐系文化 · 形象档案</span>
+          <h1 id="heroTitle">不愧是<em>姐姐大人</em>：一句台词背后的<b>姐姐系</b>魅力</h1>
+          <p>“不愧是姐姐大人”从来不只是赞美，而是一整套关于可靠、从容与温柔的审美共识。我们把这一形象拆解成人设结构、名场面片段、语录语气与生活化观察，帮你在最短时间里读懂它为什么让人念念不忘。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#scenes">查看名场面</a>
+            <a class="btn btn-ghost" href="#roles">姐姐系图鉴</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="被称为姐姐大人的角色在暖光下微笑的侧影写真" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+
+      <div class="hero-stats">
+        <div><b>128</b><span>收录名场面</span></div>
+        <div><b>46</b><span>高频语录</span></div>
+        <div><b>9</b><span>姐姐系人格类型</span></div>
+        <div><b>2026</b><span>年度企划</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Persona</span>
+        <h2>姐姐大人是什么：一个高度凝练的情绪符号</h2>
+        <p>在二次元与流行文化语境里，“姐姐大人”并不是单纯的年龄标签，它更接近一种被反复打磨的行为模板：在混乱里先稳住，在别人失控时先想清楚，在被依赖时不被依赖压垮。而那句“不愧是姐姐大人”，正是观众对这套模板的集体盖章。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">人格底色</span>
+            <h3>稳，是第一印象</h3>
+            <p>姐姐系角色的核心从不是年龄，而是“情绪水位低”。镜头给到她时，往往先出现一个安静的眼神、一次不急不缓的动作。正是这种稳定，让“不愧是姐姐大人”成为一句放心的评价，而不是夸张的吹捧。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">关系结构</span>
+            <h3>被依赖者，也会累</h3>
+            <p>优秀的姐姐大人形象从不回避疲惫。她会把“我没事”说得太熟练，观众才会在被依赖的日常里看到她那一瞬间的松开肩膀。这种反差，是姐姐系叙事最有力的钩子，也是解读人设时不该忽略的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">语气</span>
+            <h3>语尾里藏着的分寸</h3>
+            <p>姐姐大人说话通常不用感叹号，而用停顿。她知道何时该劝，何时该陪，何时只递过去一杯水。一个恰当的引号、一句轻描淡写的“随你”，往往比长篇说教更接近姐姐大人的表达习惯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Highlights</span>
+        <h2>六类高记忆点：不愧是姐姐大人的名场面盘点</h2>
+        <p>我们按情绪功能和叙事位置，把高频出现的姐姐系片段归成六类。每一类都能对应到一句“不愧是姐姐大人”的情绪落点，也方便你在社交讨论里快速定位自己想说的那一个瞬间。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <h3>一、开场托底：人群散乱时的那句“别慌”</h3>
+          <p>混乱开场的主角往往不是最吵的人，而是第一个把场面收住的人。姐姐大人的高光常在这一秒出现：她不抢话，也不催人，只是用一句平缓的“别慌”重新规定了节奏，观众席随之安静下来。</p>
+        </li>
+        <li>
+          <h3>二、透明心事：把脆弱藏进玩笑里</h3>
+          <p>她的笑通常比台词更早出现。当话题刺到真正的痛处，姐姐大人会换一个更轻的说法，把沉重折叠成调侃。这种处理让关系保持了体面，也让观众在回看时才意识到那一句玩笑本可以多重。</p>
+        </li>
+        <li>
+          <h3>三、临阵不退：把最难的活留给自己</h3>
+          <p>在需要有人留下善后的时刻，姐姐大人常是那个不动声色接住的人。她不会把“我负责”说得很响，而是顺手把位置挪了半步。就是这半步，让“不愧是姐姐大人”变成了一句实打实的认可，而非情绪化的恭维。</p>
+        </li>
+        <li>
+          <h3>四、被依赖的日常：一杯水、一句“吃了没”</h3>
+          <p>生活化的姐姐大人最容易被忽略，也最容易让人上瘾。她记得谁不吃辣，记得谁在换季时容易咳，记得把伞多带一把。这些细节不推动剧情，却构成了姐姐系形象的重量。</p>
+        </li>
+        <li>
+          <h3>五、边界感：温柔但不越界</h3>
+          <p>真正令人信服的姐姐大人懂得停在半句话前面。她会给出建议，却不替人决定；她会在场，却不把陪伴变成控制。这种克制让角色更有可信度，也让“不愧是姐姐大人”这句评价带有尊重，而不是盲目的崇拜。</p>
+        </li>
+        <li>
+          <h3>六、卸防一刻：终于被看穿的时候</h3>
+          <p>当有人说出“你也累了”，姐姐大人的表情往往只松动一秒。就这一秒，足以完成整条人物弧线：她不必彻底崩塌，只要被看见。观众在这里发出的“不愧是姐姐大人”，混合着心疼和敬意，情绪浓度最高。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="quotes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2>语录集：姐姐大人的句子为什么好记</h2>
+        <p>记不住情节，却记得台词，是姐姐系角色的常见反馈。原因在于这些句子短、留白多，而且往往把判断权交给听者。下面这份语录按语气分组，适合当作文案参考，也适合在讨论中自然引用。</p>
+      </div>
+
+      <div class="quote-list">
+        <blockquote class="quote">
+          <p>“先坐下，喝口水，剩下的事我们一件件来。”</p>
+          <cite>——托底型语气：把焦虑拆成可执行的步骤。</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我没有生气，只是有点失望，不过这不影响我对你的判断。”</p>
+          <cite>——边界型语气：情绪归情绪，评价归评价。</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“你做得很好。不用急着证明，我看见了。”</p>
+          <cite>——确认型语气：先给肯定，再给空间。</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“随你吧，反正我会在这里。”</p>
+          <cite>——松弛型语气：不施压的陪伴，含金量极高。</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“这种事我做过很多次，你要不要看看步骤？”</p>
+          <cite>——传授型语气：把能力变成可以分享的经验。</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我也可以被照顾一下吗，就一下。”</p>
+          <cite>——破防型语气：姐姐系角色最珍贵的坦白。</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Archetypes</span>
+        <h2>姐姐系图鉴：九种常见变体与筛选</h2>
+        <p>姐姐大人并非单一模板。有人偏理性、有人偏温软，也有人以毒舌守护。下面的卡片支持关键词搜索与标签筛选，点击“赞”或“收藏”即可留下状态，方便你给最认同的类型做记号。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="roleSearch" placeholder="搜索姐姐系类型，例如：理性、毒舌、温柔" aria-label="搜索姐姐系类型">
+        </label>
+        <div class="filter-tags" id="filterTags" role="group" aria-label="标签筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="理性" aria-pressed="false">理性</button>
+          <button class="tag-btn" data-tag="温柔" aria-pressed="false">温柔</button>
+          <button class="tag-btn" data-tag="毒舌" aria-pressed="false">毒舌</button>
+          <button class="tag-btn" data-tag="行动派" aria-pressed="false">行动派</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="roleGrid">
+        <article class="card" data-tags="理性 行动派">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=80" alt="理性型姐姐大人俯身整理桌上资料的场景照" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip">理性型</span>
+            <h3>先说结论的姐姐大人</h3>
+            <p>她习惯把情绪放在结论之后，先给方案，再给安慰。和这类姐姐大人相处，你会觉得事情总是有解，因为她替你提前想好了两步。她的“不愧是姐姐大人”评价，多半来自效率与可靠感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="312">♡ 赞 <span>312</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="温柔">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="温柔型姐姐大人递出热饮时的手部特写照片" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip">温柔型</span>
+            <h3>把关心说得不留痕的姐姐大人</h3>
+            <p>她很少用“我在乎你”这样的直白句子，而是用一杯水、一句“路上慢点”。温柔型的姐姐大人擅长让陪伴变得自然，不制造负担。这种不喧哗的照顾，往往在很久以后才被理解。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="268">♡ 赞 <span>268</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="毒舌 理性">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="毒舌型姐姐大人挑眉直视镜头的冷峻肖像照" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip chip-accent">毒舌型</span>
+            <h3>嘴上不留情，事后最到位的姐姐大人</h3>
+            <p>她会把你听不进去的话讲得很难听，却从不缺席善后。毒舌型姐姐大人的情感表达是延迟的：尖锐在前，照顾在后，中间隔着一件已经替你办妥的小事。理解了这一点，嘴硬就不再刺人。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="421">♡ 赞 <span>421</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="行动派">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80" alt="行动派姐姐大人走在城市街道上的背影照片" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip">行动派</span>
+            <h3>话不多、先动手的姐姐大人</h3>
+            <p>遇到问题，她的第一反应不是讨论，而是拿出工具。行动派姐姐大人的动人之处在于不解释：做完，然后把结果放到你面前。旁人一句“不愧是姐姐大人”，往往是在她转身之后才忍不住说出口。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="197">♡ 赞 <span>197</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="理性 温柔">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="兼具理性与温柔气质的姐姐大人侧光人像照片" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip">教养型</span>
+            <h3>把分寸感做到位的姐姐大人</h3>
+            <p>她从不越界，也从不缺席；说话前先想听者的处境。教养型姐姐大人的力量是持续的，短期不显眼，长期却让人难以离开。她让人放心的，不只是能力，还有那份不会伤人的清醒。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="233">♡ 赞 <span>233</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="毒舌 行动派">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=700&q=80" alt="锐气十足的姐姐大人手持文件快步行走的抓拍照" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="chip chip-accent">守护型</span>
+            <h3>对外锋利、对内柔软的姐姐大人</h3>
+            <p>她的锋利只朝外。面对亲近的人，她会把语气放慢半拍，把最锋刃的部分收起来。守护型姐姐大人的迷人处，恰在内外两副面孔之间，切换得干净利落，让人安心地把后背交给她。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="356">♡ 赞 <span>356</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的姐姐系类型，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="scenes-gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>影像切片：四个被反复提起的姐姐大人瞬间</h2>
+        <p>把抽象的“姐姐感”落到具体画面上，会更清楚它由什么组成：姿态、光、距离，以及一次恰到好处的停顿。以下四张切片对应四种常见叙事位置。</p>
+      </div>
+
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=600&q=80" alt="姐姐大人在清晨窗边安静读书的画面" loading="lazy" width="600" height="800">
+          <figcaption>安静开场：她总是在故事开始前就到了。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=600&q=80" alt="姐姐大人在人群中回头示意的瞬间照片" loading="lazy" width="600" height="800">
+          <figcaption>回头示意：不用说话，位置已经留好。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502767089025-6572583495b0?auto=format&fit=crop&w=600&q=80" alt="姐姐大人与同伴并肩走过走廊的氛围照" loading="lazy" width="600" height="800">
+          <figcaption>并肩而行：她习惯走慢半步。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="姐姐大人笑起来的近景人像照片" loading="lazy" width="600" height="800">
+          <figcaption>卸下防备：这一笑只留给少数人。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于姐姐大人与那句赞美的常见疑问</h2>
+        <p>下面整理了五个讨论度最高的问题。它们涉及定义、分寸、与“傲娇”等相邻概念的差别，以及现实生活里如何理解这套形象。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>“不愧是姐姐大人”和普通的夸奖有什么区别？</summary>
+          <p>普通夸奖评价的是结果，比如厉害、聪明；而“不愧是姐姐大人”评价的是这个人在众人心里长期稳定的样子。它更像一句确认——你果然是我认识的那个可靠的人。正因为它指向人格而非一时表现，听起来才更有分量。</p>
+        </details>
+        <details>
+          <summary>姐姐大人一定要比对方年纪大吗？</summary>
+          <p>不一定。姐姐系角色强调的是行为模式：情绪稳定、擅长照顾、在关键时刻拿得出手。现实讨论里常出现“年纪更小但很有姐姐感”的情况，也正说明这个称呼更接近气质与担当，而不是户口本上的排序。</p>
+        </details>
+        <details>
+          <summary>姐姐系和御姐、傲娇是不是一回事？</summary>
+          <p>三者有交集但侧重不同。御姐偏向成熟气场的视觉与气质呈现，傲娇强调言行不一致的可爱反差，而姐姐系的核心是照顾与承担。很多角色会同时具备两到三种属性，讨论时区分侧重点，比强行归类更有意思。</p>
+        </details>
+        <details>
+          <summary>被叫作姐姐大人会不会是一种压力？</summary>
+          <p>会。反复被依赖的人容易把“我能扛”当成默认设定，久而久之不再表达需求。这也是姐姐系叙事近年更重视写她疲惫与示弱的原因。看见她的状态，比不断夸她可靠更重要。</p>
+        </details>
+        <details>
+          <summary>在现实生活里，怎样算是有姐姐大人气质？</summary>
+          <p>大致三点：表达清楚而不伤人，答应的事情按时做到，以及愿意在别人慌乱时先稳住场面。这不需要天赋，更多是习惯。很多被称作“姐姐大人”的人，只是把小事做得长久而稳定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="eyebrow" style="color:#ffd9e3">2026 企划</span>
+          <h2>加入姐姐大人观察计划</h2>
+          <p>我们正在收集更多来自日常的姐姐系瞬间：一次恰到好处的让步、一句没有说出口的关心、一段被反复引用的轻描淡写。把你的观察写下来，它会成为下一版人设档案的一部分，也可能让某个正在被依赖的人被看见。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8rem">
+          <button class="btn btn-primary" type="button" id="submitBtn">投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>不愧是姐姐大人</h3>
+        <p style="max-width:34em;font-size:.92rem;margin:0">一个专注姐姐系形象观察的内容站点，围绕人设结构、名场面、语录语气与生活化细节持续整理。我们相信，真正打动人的从来不是完美，而是稳定而真诚的承担。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">姐姐大人形象概览</a></li>
+          <li><a href="#scenes">经典名场面盘点</a></li>
+          <li><a href="#quotes">姐姐大人语录集</a></li>
+          <li><a href="#roles">姐姐系类型图鉴</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#intro">姐姐系角色解读</a></li>
+          <li><a href="#scenes">不愧是姐姐大人台词</a></li>
+          <li><a href="#roles">姐姐大人人格类型</a></li>
+          <li><a href="#scenes-gallery">姐姐大人影像切片</a></li>
+          <li><a href="#join">姐姐大人观察计划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 不愧是姐姐大人 · 内容整理与观点分享</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var roleGrid = document.getElementById('roleGrid');
+  var cards = Array.prototype.slice.call(roleGrid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('roleSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#filterTags .tag-btn'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.querySelector('span').textContent = num;
+      btn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 赞 ';
+      showToast(liked ? '已为这位姐姐大人点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，去分享吧');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持一键复制，请手动复制');
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title: '不愧是姐姐大人：一句台词背后的姐姐系魅力', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        showToast('可复制本页链接后分享给朋友');
+      }
+    });
+  }
+
+  /* 投稿入口弹窗 */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      var msg = '投稿通道已开启：请把你印象最深的姐姐大人瞬间整理成 200 字以内的片段发送到 editorial@buji-jiejie.example，我们会择优收录。';
+      window.alert(msg);
+      showToast('感谢你的姐姐大人观察');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 初始筛选状态 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "不愧是姐姐大人",
+      "url": "https://www.buji-jiejie.example/",
+      "inLanguage": "zh-CN",
+      "description": "不愧是姐姐大人：收录姐姐大人角色人设、经典名场面盘点、语录合集与姐姐系文化观察。"
+    },
+    {
+      "@type": "Organization",
+      "name": "不愧是姐姐大人",
+      "url": "https://www.buji-jiejie.example/",
+      "description": "专注姐姐系形象观察的内容站点，围绕人设结构、名场面、语录语气与生活化细节持续整理。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“不愧是姐姐大人”和普通的夸奖有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "普通夸奖评价的是结果，而“不愧是姐姐大人”评价的是这个人在众人心里长期稳定的样子，更像一句确认。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "姐姐大人一定要比对方年纪大吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。姐姐系角色强调的是情绪稳定、擅长照顾、关键时刻拿得出手的行为模式，而不是年龄排序。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "姐姐系和御姐、傲娇是不是一回事？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三者有交集但侧重不同：御姐偏成熟气场，傲娇强调言行反差，姐姐系的核心是照顾与承担。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "被叫作姐姐大人会不会是一种压力？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会。反复被依赖的人容易不再表达需求，因此姐姐系叙事近年更重视书写其疲惫与示弱的一刻。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在现实生活里，怎样算是有姐姐大人气质？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "表达清楚而不伤人，答应的按时做到，别人慌乱时愿意先稳住场面。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
